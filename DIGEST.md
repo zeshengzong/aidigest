@@ -1,5 +1,7 @@
 # 🤖 AI Digest – Archive Index
 
+- [2027-01-01](archives/2027-01-01.md)
+
 - [2026-12-31](archives/2026-12-31.md)
 
 - [2026-12-30](archives/2026-12-30.md)
